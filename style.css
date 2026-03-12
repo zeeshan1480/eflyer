@@ -1,0 +1,252 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#navbar{
+    background-color: #2b2a29;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px;
+    clip-path: polygon(0 0, 100% 0, 97% 97%, 3% 97%);
+    width: 90%;
+    margin: 0 auto;
+}
+#navbar li{
+    list-style:none;
+    /* margin: 0 20px; */
+}
+#navbar li a{
+    color: white;
+    text-decoration: none;
+}
+
+#hero-section{
+    background: url('assets/banner-bg.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+}
+.hero-content{
+    height: 80%;
+}
+.logo{
+    display: block;
+    margin: 20px auto;
+}
+.hero-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: auto;
+}
+#hamburger-icon{
+    font-size: 40px;
+    color: white;
+}
+.category-dropdown{
+    background-color: #2b2a29;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+
+}
+.search-bar{
+    display: flex;
+    width: 400px;
+}
+.search-bar input{
+    width: 100%;
+    outline: none;
+    border: none;
+    padding: 10px;
+    /* border-radius: 5px; */
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+.search-bar button{
+    border: none;
+    padding: 0 15px;
+    background-color: #f26522;
+    color: white;
+    /* border-radius: 5px; */
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+.textCol{
+    background-color: white;
+    color: black;
+}
+.hero-header-icon{
+    color: white;
+    display: flex;
+    gap: 15px;
+    font-size: 20px;
+}
+.hero-body{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 80%;
+    gap: 10px;
+    color: white
+}
+.hero-body h1{
+    font-size: 50px;
+    width: 40%;
+    text-align: center;
+}
+.hero-body button{
+    background-color: #2b2a29;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+
+}
+
+/* ========== section two ======== */
+.fashion {
+  text-align: center;
+  padding-top: 40px;
+}
+.section {
+  background-color: #e7dfdf;
+  width: 100%;
+  /* margin: auto; */
+  font-family: sans-serif;
+  text-align: center;
+  
+}
+.cards {
+ 
+  margin: 40px auto;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+gap: 20px;
+  background-color: #ffffff;
+  width: 29%;
+  padding: 30px 20px;
+}
+span {
+  color: rgba(214, 22, 22, 0.897);
+}
+.card img {
+  max-width: 100%;
+  margin: auto;
+}
+.buy {
+  display: flex;
+  justify-content: space-between;
+  gap: 120px;
+}
+.more {
+  font-size: 16px;
+  font-weight: 800;
+}
+.now {
+  color: rgba(214, 22, 22, 0.897);
+}
+.fa-angle-right {
+  background-color: #30302e;
+  font-size: 30px !important;
+  color: #ffffff;
+  padding: 20px 30px;
+  text-align: center;
+  font-size: 50px;
+}
+.circle {
+  display: block;
+  /* margin: auto; */
+  width: 100px;
+  height: 100px;
+  border-top: 17px solid black;
+  border-bottom: 17px solid black;
+  border-right: 17px solid rgba(214, 22, 22, 0.897);
+  border-left: 17px solid rgba(214, 22, 22, 0.897);
+  margin: 30px auto;
+  border-radius: 50%;
+}
+
+.footer {
+  background-color: black;
+  color: white;
+font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  /* margin: 30px 0; */
+}
+.footer img{
+  margin-top: 40px;
+}
+.anchor{
+  display: flex;
+  justify-content: center;
+ gap: 15px;
+ font-size: 16px;
+ font-weight: 100;
+ font-family: sans-serif;
+}
+.anchor a{
+  text-decoration: none;
+  color: white;
+}
+
+.subscribe {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+ 
+  background-color: black;
+  padding: 20px 0;
+  position: relative;
+}
+
+.subscribe input {
+  background-color: black;
+  border: none;
+  border-bottom: 1px solid #aaa;
+  outline: none;
+  color: white;
+  font-size: 18px;
+  width:600px;
+  
+  padding: 10px 0;
+}
+
+.subscribe input::placeholder {
+  color: #ccc;
+}
+
+.subscribe button {
+  background-color: black;
+  border: none;
+  color: #ff6a00;
+  font-size: 18px;
+  cursor: pointer;
+  position: absolute;
+  right: 0px;
+}
+.num{
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+  gap: 30px;
+  margin-bottom: 20px;
+}
